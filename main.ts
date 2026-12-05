@@ -1,25 +1,26 @@
 // Entry for "SOL Tomorrow: The Sharpest Call Wins" (make.fun).
 // Writes the one-call forecast to entry.txt in the harness output dir.
-// The text is fixed at build time from the fresh overnight market read
-// (Sat 5 Dec morning, OKX) so every grader run emits identical bytes.
+// The text is fixed at build time from the fresh Saturday-evening market
+// read (Sat 5 Dec, OKX) so every grader run emits identical bytes.
 //
-// Thesis drivers behind the $52.50 settle call:
-// - Overnight capitulation flush: SOL flushed to $51.64 through the
-//   prior base — downside momentum, not a base build.
-// - OI cut without a washout of longs: open interest fell from $253M
-//   to $151M in the flush, yet accounts still sit 3.58 long
-//   dip-buying, so crowded dip-buyers remain fuel for a second leg.
-// - BTC shelf break: BTC broke its $50,732 shelf and flushed to
-//   $41,540, removing the market-wide bid that held SOL's prior base.
-// - Momentum into thin books: price already bleeding again from
-//   $57.56 into thin Sunday liquidity favors a retest of the flush
-//   low and a $52.50 settle; only a close above $57.90 proves the
-//   breakdown failed.
+// Thesis drivers behind the $52.50 settle call (292 chars, ≤300 limit):
+// - Failed bounce: Saturday's relief bounce stalled at $58.14 and faded
+//   to $56.04, hourly closes capped at $57.80 — buyers never held it.
+// - Crowded longs remain: funding is back at +0.01%/8h and accounts
+//   still sit ~3.5 long (about 80% long top traders), so crowded
+//   dip-buyers stay fuel for a second leg down.
+// - BTC $43k hold caps bounces: BTC held above $43k all day, so the
+//   crash tailwind is gone — but that hold only caps relief bounces;
+//   it does not rescue crowded SOL longs.
+// - Thin Sunday books: no fresh bid under those longs into thin
+//   Sunday liquidity favors a second leg to the $51.64 flush low and
+//   a $52.50 settle; only a close above $58.50 proves the failed
+//   bounce wrong.
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const call =
-  "SOL settles at $52.50 tomorrow: the overnight flush to $51.64 cut open interest from $253M to $151M yet accounts still sit 3.58 long dip-buying, BTC broke its $50,732 shelf and flushed to $41,540, and price is already bleeding again from $57.56 on thin Sunday books. Wrong on a close above $57.90.";
+  "SOL settles at $52.50 tomorrow: Saturday's bounce failed at $58.14 and faded to $56.04, funding is back at +0.01% with accounts still 3.5 long, and BTC's $43k hold caps bounces — crowded dip-buyers fuel a second leg to the $51.64 flush low on thin Sunday books. Wrong on a close above $58.50.";
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 mkdirSync(outDir, { recursive: true });
