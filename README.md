@@ -8,18 +8,18 @@ One exact settle price for tomorrow, the positioning evidence that forces it, an
 
 ## The call
 
-SOL settles at $64.50 tomorrow: Thursday's flush to $62.61 built open interest instead of clearing it, funding stayed positive, accounts still 2.93 long, and today's $70.68 bounce failed as a lower high, so thin Saturday liquidity drags price back to retest the flush. Wrong on a close above $70.70.
+SOL settles at $52.50 tomorrow: the overnight flush to $51.64 cut open interest from $253M to $151M yet accounts still sit 3.58 long dip-buying, BTC broke its $50,732 shelf and flushed to $41,540, and price is already bleeding again from $57.56 on thin Sunday books. Wrong on a close above $57.90.
 
 ## Why this number
 
-- Thursday 3 Dec flushed SOL from $72.76 to $62.61 on 3.6x normal volume, yet open interest rose into the drop ($241M to $253M on OKX) instead of clearing — positioning got heavier, not cleaner.
-- Funding stayed positive (+0.01%) through a 14% intraday fall and long/short accounts still sit at 2.93, so crowded longs were never forced out.
-- Friday's bounce died at $70.68, a lower high under the two-week $72–74 supply shelf, with BTC below $51k pressing its own invalidation.
-- Saturday books are thin: with no fresh bid under a crowded long, price drifts back to retest the flush zone and settles near $64.50. A close above $70.70 breaks the lower-high structure and kills the call.
+- SOL flushed overnight to $51.64, breaking the prior base outright, and is already bleeding again from $57.56 (about $55.22 at the morning read) — momentum is down, not basing.
+- Open interest was cut from $253M to $151M in the flush, yet accounts still sit 3.58 long dip-buying with funding flipped to -0.009%: leverage left, but crowded long dip-buyers did not, leaving fuel for a second leg down.
+- BTC broke its $50,732 shelf and flushed to $41,540 (about $43,542 at the read), removing the market-wide bid that held SOL's prior base.
+- Thin Sunday books offer no fresh bid under those dip-buyers, so price retests the flush low and settles near $52.50. A close above $57.90 proves the breakdown failed and kills the call.
 
 ## How it was chosen
 
-24 candidate calls (bearish, bullish, neutral) were judged blind, pairwise, in both label orders against the published brief. The champion went 5-0 in a six-way final round-robin, then a revision pass added the positive-funding evidence and a close-based invalidation; the revised text beat the champion and both sibling revisions 2-0 in every pairing.
+This is the round-2 revision. The round-1 entry finished rank 30 of 2,086, outside the top-3 paid zone, and the overnight flush broke its thesis. Fresh candidate calls across bearish, bullish, and range families were built from the morning market read and blind-benchmarked against the live entry on the published criteria — concrete prediction, specific number, real quantified driver, checkable invalidation, clarity. This $52.50 retest call won on fresher quantified drivers and a tighter invalidation, and was resubmitted under Force_Last only because it benchmarked stronger than the entry it replaces.
 
 ## Run
 
